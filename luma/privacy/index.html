@@ -44,6 +44,9 @@
 <h3>Built-in iOS browser</h3>
 <p>Web browsing is optional. The start page, shortcut icons and engine selection are local; showing them does not fetch remote suggestions or favicons. Submitting a search sends the terms to your selected search engine; opening a page contacts that website and its resources directly. Websites may use their own ads, cookies or tracking under their policies. Luma does not proxy, upload or analyze your browsing through an operator service.</p>
 <p>Normal browser cookies/cache and bounded browsing history, recently closed entries, bookmarks, shortcuts and engine preferences are stored on this device. Browser settings can clear normal history or website cookies/cache separately; clearing website data closes normal tabs in every Luma window and signs websites out. Private tabs use a nonpersistent website store and do not save visits or recently closed entries; closing the last private tab ends that private session after any live download has retired. Private mode is not anonymity from websites or the network. Bookmarks and downloads you explicitly save remain on the device. Downloads keep the current website session in WebKit; credentials are not copied to Luma download-link metadata. Failed local saves can retain a complete private temporary artifact for Retry Save or Discard. Transfers are session-bound and background completion or restart resume is not guaranteed.</p>
+<h3>Temporary previews from your SMB source</h3>
+<p>Opening a supported document from your selected SMB source reads its bytes into a temporary file on this device for the native reader or system preview. Viewing is not memory-only, but it does not automatically create an imported Local Files record or send the document to Luma-operated servers. The NAS still sees the direct requests made through your configured connection.</p>
+<p>Temporary bytes can remain while a reader or related action is using them, or after interruption until cleanup. Temporary EPUB viewing does not create a saved book-progress record. Choosing Save Copy, a Markdown saved copy or a PDF page-copy operation creates a separate local file that follows the app-owned retention and backup rules below. These actions do not modify or delete the NAS original. Sharing or exporting a chosen file remains a separate action to your selected recipient or provider.</p>
 <h2>4. System permissions and access control</h2>
 <ul>
 <li>
@@ -82,6 +85,9 @@
 <h3>iOS 内置浏览器</h3>
 <p>网页浏览是可选操作。起始页、快捷图标和引擎选择在本地展示，不会因此获取远程建议或网站图标。提交搜索会将搜索词发送给你选择的引擎；打开网页会直连该网站及页面资源。网站可能按自身政策展示广告、使用 Cookie 或追踪。Luma 不通过运营方服务代理、上传或分析你的浏览内容。</p>
 <p>普通浏览的 Cookie、缓存、有界历史、最近关闭、书签、快捷方式及引擎偏好保留在本机。浏览器设置可分别清除普通历史或网站 Cookie/缓存；清除网站数据会关闭 Luma 所有窗口中的普通标签并退出网站登录。私密标签使用非持久网站存储，不保存访问或最近关闭记录；关闭最后一个私密标签后，会在仍活动的下载实际结束后终止该会话。私密模式不意味着对网站或网络匿名。你主动保存的书签与下载文件会保留在本机。下载使用 WebKit 当前网站会话，不将凭证复制到 Luma 下载链接元数据。保存失败时可能保留完整临时文件供重试或丢弃。传输与当前会话关联，不保证后台完成或重启续传。</p>
+<h3>来自自选 SMB 来源的临时预览</h3>
+<p>打开所选 SMB 来源中支持的文档时，会将相应字节读取为本机临时文件，供原生阅读器或系统预览使用。查看并非只在内存中进行，但不会自动建立“本地文件”导入记录，也不会将文档发送到 Luma 运营方服务器；NAS 仍可观察通过你配置的连接发起的直接请求。</p>
+<p>临时字节可能在阅读器或相关操作仍使用它们时保留，也可能在中断后保留至后续清理。临时 EPUB 阅读不会建立已保存的书籍进度记录。主动选择“保存副本”、Markdown 另存副本或 PDF 页面另存操作，才会创建独立本地文件，并适用下文的应用自有文件保留与备份规则。这些操作不修改或删除 NAS 原文件；分享或导出所选文件仍是发送至你指定接收方或提供方的独立操作。</p>
 <h2>4. 系统权限与访问控制</h2>
 <ul>
 <li>
