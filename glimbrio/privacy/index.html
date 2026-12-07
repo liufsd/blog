@@ -21,7 +21,7 @@
 </header>
 <main>
 <h1>Glimbrio Privacy Policy<br>隐私政策</h1>
-<p class="muted">Effective / 生效日期：2026-12-06 · Developer / 开发者：Liupeng / SkStore</p>
+<p class="muted">Effective / 生效日期：2026-12-07 · Developer / 开发者：Liupeng / SkStore</p>
 <div class="languages">
 <a href="#english">English</a>
 <a href="#chinese" lang="zh-Hans">简体中文</a>
@@ -53,7 +53,7 @@
 <li>
 <strong>Files and local network:</strong> access is initiated through a picker, chosen bookmark or configured direct connection. Revoke provider access or remove saved connections when no longer needed.</li>
 <li>
-<strong>Photos:</strong> permission is requested for features that save or verify chosen exported media. Manage Photos access in system Settings.</li>
+<strong>Photos:</strong> importing uses the system item picker or media you explicitly share; Glimbrio does not request whole-library read access for these paths. The system provider may download selected iCloud media. Glimbrio copies the representation supplied by the provider, which is not a promise of the original camera file or every Live Photo component. Exporting or verifying chosen saved media uses the existing Photos permissions. Manage access in system Settings.</li>
 <li>
 <strong>Face ID/Touch ID/device authentication:</strong> the system performs authentication. Glimbrio receives the result, not your biometric templates. App lock controls access to the app; it is not encryption of every file or protection against every capture method.</li>
 </ul>
@@ -62,6 +62,7 @@
 <p>App-owned files and metadata remain until you delete them or remove the app's data. Local Files deletion is permanent in the current iOS workflow; there is no user-facing restore guarantee. Active readers, playback or sharing may retain a file until actual use finishes. Removing a saved location or catalog reference does not delete the external original; deleting a downloaded owned file does remove that copy.</p>
 <p>Video-history controls hide, stop recording or clear video history; book checkpoints are separate. Deleting an imported book also requests removal of its reading state; removal errors are reported. Clearing temporary playback cache does not delete imported files or downloads. Failed operations can retain partial work or completed exports for recovery/retry.</p>
 <p>App data may be included in ordinary device/system backups according to your settings. iOS offloading can retain app data. Deleting the app does not erase copies previously exported/shared, external originals, provider backups, or Mac files outside the app. Keychain entries may outlive app removal according to OS behavior. Removing a saved connection deletes its saved password; disabling app lock changes its enabled setting. For a backup or third-party copy, use that service's deletion controls.</p>
+<p>On iOS, the app and its share extension exchange only selected media copies and the app-language preference in an App Group on the same device. Saving in the extension publishes an inbox batch; importing creates independent Local Files copies. Pending batches can be deleted from the inbox. Cancelled work is cleaned up after active copying stops; abandoned incomplete drafts with an expired lease may be removed after seven days. Pending and partial transfers can remain for retry after interruption and are excluded from backup. External originals are not deleted. System playback controls can show the current display title, position and playback state; explicit remote Play may continue the current audio in the background. These system integrations do not upload content to a Glimbrio service.</p>
 <h2>6. Support, changes and contact</h2>
 <p>No Glimbrio operator account exists to delete. Local data controls and OS/provider settings are the primary way to manage your content. For privacy questions or a request concerning information you voluntarily sent to support, contact <a href="mailto:liupwade@gmail.com">liupwade@gmail.com</a>. We use support correspondence to address the request; do not send credentials or private media.</p>
 <p>We may update this policy when actual practices change. The effective date and latest policy are published at this URL. See <a href="../">About &amp; Support</a> for product scope and contact options.</p>
@@ -94,7 +95,7 @@
 <li>
 <strong>文件与本地网络：</strong>访问由系统选择器、所选书签或已配置的直连发起；不再使用时可撤销提供方权限或移除连接。</li>
 <li>
-<strong>相册：</strong>保存或验证选定导出媒体的功能会请求相关权限，可在系统设置中调整。</li>
+<strong>相册：</strong>导入使用系统项目选择器或你主动分享的媒体，这些路径不请求读取整个相册的权限。系统提供方可能下载所选 iCloud 媒体。Glimbrio 复制提供方交付的内容表示，不承诺原始相机文件或完整 Live Photo 组件；保存或验证选定导出媒体仍使用已有相册权限。可在系统设置中调整访问权限。</li>
 <li>
 <strong>面容 ID/触控 ID/设备认证：</strong>由系统完成认证，Glimbrio 获取结果而非生物特征模板。应用锁控制访问，不等于加密所有文件，也不保证防止所有截图/录制方式。</li>
 </ul>
@@ -103,6 +104,7 @@
 <p>应用自有文件和元数据会保留至你删除它们或移除应用数据。当前 iOS 本地文件删除是永久操作，没有面向用户的恢复保证；活跃阅读、播放或分享可在实际使用结束前保留文件。移除保存位置或内容库引用不会删除外部原文件；删除已下载的自有文件会移除该副本。</p>
 <p>视频历史控制用于隐藏、停止记录或清除视频记录；书籍进度独立保存；删除导入书籍时也会尝试移除对应阅读状态，移除错误会提示。清理播放临时缓存不删除导入文件或下载内容。失败操作可能保留部分任务或已完成导出，以便恢复/重试。</p>
 <p>应用数据可按你的设置纳入普通设备/系统备份；iOS 卸载 App（保留数据）可能继续保留应用数据。删除应用不会清除此前导出/分享的副本、外部原文件、提供方备份或 Mac 应用外的文件。钥匙串信息可能依系统行为在移除应用后保留；移除保存连接会删除相应保存密码，关闭应用锁会改变其启用状态。备份和第三方副本需使用对应服务的删除控制。</p>
+<p>iOS 主应用和分享扩展仅通过同一设备上的 App Group 交换选定媒体副本及应用语言偏好。扩展保存会发布一批收件箱项目，导入后生成独立本地文件副本；待处理批次可从收件箱删除。取消任务会在活跃复制结束后清理；已过七天且无活跃租约的未完成草稿可被清理。中断后的待处理或部分传输可能保留供重试，传输暂存不纳入备份；不会删除外部原文件。系统播放控制可展示当前显示标题、播放位置和状态；主动使用系统播放按钮可以继续当前来源的后台音频。这些系统集成不会将内容上传到 Glimbrio 服务。</p>
 <h2>6. 支持、变更与联系</h2>
 <p>Glimbrio 没有需要删除的运营方账号，本地数据控制和系统/提供方设置是管理内容的主要方式。隐私问题或针对你主动发送给支持的信息的请求，请联系 <a href="mailto:liupwade@gmail.com">liupwade@gmail.com</a>。支持来信用于处理相应请求，请勿发送凭证或私人媒体。</p>
 <p>实际处理方式变更时，我们可能更新本政策，并在本 URL 公布生效日期及最新内容。产品范围与联系方式见<a href="../">关于与支持</a>。</p>
