@@ -21,7 +21,7 @@
 </header>
 <main>
 <h1>Glimbrio Privacy Policy<br>隐私政策</h1>
-<p class="muted">Effective / 生效日期：2026-12-07 · Developer / 开发者：Liupeng / SkStore</p>
+<p class="muted">Effective / 生效日期：2026-12-08 · Developer / 开发者：Liupeng / SkStore</p>
 <div class="languages">
 <a href="#english">English</a>
 <a href="#chinese" lang="zh-Hans">简体中文</a>
@@ -36,14 +36,14 @@
 <h2>3. User-directed network operations and third parties</h2>
 <ul>
 <li>Connecting to a NAS, server, local folder or file provider accesses the location you select. That server/provider can observe its normal requests, account, IP address and file paths. A cloud-backed system file provider may download or synchronize data under your provider settings.</li>
-<li>Direct downloads and platform-link resolution contact the chosen website/source and its related download endpoints. The source can see normal HTTP/network request information. HTTPS uses system trust; HTTP and FTP are unencrypted.</li>
+<li>When you start a supported download, Glimbrio contacts the source you select and its related download endpoints directly. The source can see normal HTTP/network request information. Ordinary browser downloads use the current website session in WebKit. These operations do not grant content rights or replace any authorization required by the source. HTTPS uses system trust; HTTP and FTP are unencrypted.</li>
 <li>Magnet/BitTorrent tasks communicate with trackers, discovery services and peers. Peers may see your IP address and torrent identifiers; the protocol can exchange metadata and file pieces in both directions. A torrent task is not a private connection to the developer.</li>
 <li>Exporting to Photos/Files or invoking system sharing sends or copies only the items you choose to the selected destination/recipient. Those services have their own privacy and retention rules.</li>
 <li>Opening the privacy/support website, email or GitHub takes you to an external service. These two static Glimbrio web pages have no analytics/tracking scripts, ads, embedded forms or remote fonts; GitHub Pages may process ordinary hosting/security request logs under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy policy</a>.</li>
 </ul>
 <p>Glimbrio does not silently substitute an operator cloud processor for a missing local tool. This policy does not promise that a chosen server, peer, website or provider collects no information.</p>
 <h3>Built-in iOS browser</h3>
-<p>Web browsing is optional. The start page, shortcut icons and engine selection are local; showing them does not fetch remote suggestions or favicons. Submitting a search sends the terms to your selected search engine; opening a page contacts that website and its resources directly. Websites may use their own ads, cookies or tracking under their policies. Glimbrio does not proxy, upload or analyze your browsing through an operator service.</p>
+<p>Web browsing is optional and opens from Home or Files: + → Add Content → Browser → Browse Web. The start page, shortcut icons and engine selection are local; showing them does not fetch remote suggestions or favicons. Submitting a search sends the terms to your selected search engine; opening a page contacts that website and its resources directly. Websites may use their own ads, cookies or tracking under their policies. Glimbrio does not proxy, upload or analyze your browsing through an operator service.</p>
 <p>Normal browser cookies/cache and bounded browsing history, recently closed entries, bookmarks, shortcuts and engine preferences are stored on this device. Browser settings can clear normal history or website cookies/cache separately; clearing website data closes normal tabs in every Glimbrio window and signs websites out. Private tabs use a nonpersistent website store and do not save visits or recently closed entries; closing the last private tab ends that private session after any live download has retired. Private mode is not anonymity from websites or the network. Bookmarks and downloads you explicitly save remain on the device. Downloads keep the current website session in WebKit; credentials are not copied to Glimbrio download-link metadata. Failed local saves can retain a complete private temporary artifact for Retry Save or Discard. Transfers are session-bound and background completion or restart resume is not guaranteed.</p>
 <h3>Temporary previews from your SMB source</h3>
 <p>Opening a supported document from your selected SMB source reads its bytes into a temporary file on this device for the native reader or system preview. Viewing is not memory-only, but it does not automatically create an imported Local Files record or send the document to Glimbrio-operated servers. The NAS still sees the direct requests made through your configured connection.</p>
@@ -53,7 +53,11 @@
 <li>
 <strong>Files and local network:</strong> access is initiated through a picker, chosen bookmark or configured direct connection. Revoke provider access or remove saved connections when no longer needed.</li>
 <li>
-<strong>Photos:</strong> importing uses the system item picker or media you explicitly share; Glimbrio does not request whole-library read access for these paths. The system provider may download selected iCloud media. Glimbrio copies the representation supplied by the provider, which is not a promise of the original camera file or every Live Photo component. Exporting or verifying chosen saved media uses the existing Photos permissions. Manage access in system Settings.</li>
+<strong>Photos library browsing (iOS only):</strong> opening Photos &amp; Videos does not itself grant access. If you choose the authorization action, the system offers limited or full library access; limited access is supported, with a Manage Selection action. The browser shows only accessible images/videos and requests their current Photos representation, including edits supplied by Photos. Viewing or playback does not automatically create a permanent Local Files import, change or delete the Photos original, or send it to a Glimbrio service.</li>
+<li>
+<strong>iCloud and access changes:</strong> library thumbnails and initial direct previews do not authorize network retrieval. When a selected item requires iCloud, a separate Download and Open action permits Apple to retrieve that item; neighboring previews do not inherit that consent. Active Photos identifiers and per-item cloud choices are not written into the Local Files catalog. When the app observes permission or resource loss, it cancels pending work, clears affected preview data and stops affected playback. System Settings can change authorization; limited selection can also be managed in the app. Independent imported copies are not removed by revoking Photos access. Preview decoding may use bounded on-device temporary files, retained until active readers and decoders finish and cleanup runs. Apple may retain its own caches under system rules.</li>
+<li>
+<strong>Selected imports, incoming sharing and export:</strong> Import Copies uses the system item picker, and incoming shared media uses the Glimbrio share extension and Shared Inbox; these iOS paths do not require library-wide read access. The system provider may retrieve a selected iCloud item as part of providing it. The app copies the representation the provider supplies, not a guaranteed camera original or every Live Photo component. Shared Inbox copies require an explicit app import to become Local Files. Exporting or verifying chosen saved media uses the separate Photos permissions needed for that chosen operation; file export and system sharing remain separate user actions.</li>
 <li>
 <strong>Face ID/Touch ID/device authentication:</strong> the system performs authentication. Glimbrio receives the result, not your biometric templates. App lock controls access to the app; it is not encryption of every file or protection against every capture method.</li>
 </ul>
@@ -78,14 +82,14 @@
 <h2>3. 主动网络操作与第三方</h2>
 <ul>
 <li>连接 NAS、服务器、本地文件夹或文件提供方时，会访问你选择的位置；服务器/提供方可以观察正常请求、账号、IP 地址和文件路径。系统文件提供方若由云服务支持，可能按你的设置下载或同步数据。</li>
-<li>直接下载和平台分享链接解析会联系所选网站/来源及相关下载端点，对方可看到正常 HTTP/网络请求信息。HTTPS 使用系统信任机制；HTTP 和 FTP 不加密。</li>
+<li>你主动发起受支持的下载时，Glimbrio 会直接联系所选来源及相关下载端点，对方可看到正常 HTTP/网络请求信息。普通浏览器下载使用 WebKit 当前网站会话。这些操作不会授予内容权利，也不替代来源要求的授权。HTTPS 使用系统信任机制；HTTP 和 FTP 不加密。</li>
 <li>磁力/BitTorrent 任务会联系 tracker、发现服务和节点。节点可能看到 IP 地址和种子标识，协议可能双向交换元数据和文件分片。种子任务并非与开发者之间的私密连接。</li>
 <li>导出到相册/文件或使用系统分享时，会将你选择的项目发送或复制到指定目的地/接收方，对应服务适用自身隐私和保留规则。</li>
 <li>打开隐私/支持网站、邮件或 GitHub 会进入外部服务。这两个静态 Glimbrio 页面无分析/追踪脚本、广告、嵌入表单和远程字体；GitHub Pages 可能依 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私政策</a>处理普通托管/安全请求日志。</li>
 </ul>
 <p>Glimbrio 不会将缺失的本地工具悄悄替换为运营方云端处理。本政策不承诺你选择的服务器、节点、网站或提供方完全不收集信息。</p>
 <h3>iOS 内置浏览器</h3>
-<p>网页浏览是可选操作。起始页、快捷图标和引擎选择在本地展示，不会因此获取远程建议或网站图标。提交搜索会将搜索词发送给你选择的引擎；打开网页会直连该网站及页面资源。网站可能按自身政策展示广告、使用 Cookie 或追踪。Glimbrio 不通过运营方服务代理、上传或分析你的浏览内容。</p>
+<p>网页浏览是可选操作，从首页或“文件”的 + → 添加内容 → 浏览器 → 浏览网页进入。起始页、快捷图标和引擎选择在本地展示，不会因此获取远程建议或网站图标。提交搜索会将搜索词发送给你选择的引擎；打开网页会直连该网站及页面资源。网站可能按自身政策展示广告、使用 Cookie 或追踪。Glimbrio 不通过运营方服务代理、上传或分析你的浏览内容。</p>
 <p>普通浏览的 Cookie、缓存、有界历史、最近关闭、书签、快捷方式及引擎偏好保留在本机。浏览器设置可分别清除普通历史或网站 Cookie/缓存；清除网站数据会关闭 Glimbrio 所有窗口中的普通标签并退出网站登录。私密标签使用非持久网站存储，不保存访问或最近关闭记录；关闭最后一个私密标签后，会在仍活动的下载实际结束后终止该会话。私密模式不意味着对网站或网络匿名。你主动保存的书签与下载文件会保留在本机。下载使用 WebKit 当前网站会话，不将凭证复制到 Glimbrio 下载链接元数据。保存失败时可能保留完整临时文件供重试或丢弃。传输与当前会话关联，不保证后台完成或重启续传。</p>
 <h3>来自自选 SMB 来源的临时预览</h3>
 <p>打开所选 SMB 来源中支持的文档时，会将相应字节读取为本机临时文件，供原生阅读器或系统预览使用。查看并非只在内存中进行，但不会自动建立“本地文件”导入记录，也不会将文档发送到 Glimbrio 运营方服务器；NAS 仍可观察通过你配置的连接发起的直接请求。</p>
@@ -95,7 +99,11 @@
 <li>
 <strong>文件与本地网络：</strong>访问由系统选择器、所选书签或已配置的直连发起；不再使用时可撤销提供方权限或移除连接。</li>
 <li>
-<strong>相册：</strong>导入使用系统项目选择器或你主动分享的媒体，这些路径不请求读取整个相册的权限。系统提供方可能下载所选 iCloud 媒体。Glimbrio 复制提供方交付的内容表示，不承诺原始相机文件或完整 Live Photo 组件；保存或验证选定导出媒体仍使用已有相册权限。可在系统设置中调整访问权限。</li>
+<strong>相册浏览（仅 iOS）：</strong>打开“相册照片与视频”本身不会授予访问权限。你主动选择授权操作后，系统才提供有限或完全访问选项；有限访问可正常使用，并提供“管理选择”。浏览器只显示仍可访问的图片和视频，请求 Photos 提供的当前内容表示，包括 Photos 交付的编辑结果。查看或播放不会自动永久导入“本地文件”，不会修改、删除相册原件，也不会发送至 Glimbrio 服务。</li>
+<li>
+<strong>iCloud 与访问变化：</strong>相册缩略图和首次直接预览不会授权网络取回。所选项目需要 iCloud 时，另行选择“下载并打开”才允许 Apple 取回该项目；相邻项目预览不会继承这次同意。活动相册标识符和逐项云端选择不会写入“本地文件”目录记录。应用观察到权限或资源失效后，会取消待处理工作、清除受影响的预览数据并停止相应播放。可在系统设置中调整授权，也可在应用中管理有限选择。撤销相册访问不会删除已独立导入的副本；预览解码可能使用有界的本机临时文件，在活跃读取、解码结束并完成清理前保留。Apple 可能按系统规则保留自己的缓存。</li>
+<li>
+<strong>选定导入、接收分享与导出：</strong>“导入副本”使用系统项目选择器，接收的分享媒体通过 Glimbrio 分享扩展和“共享收件箱”处理；这些 iOS 路径不需要整个相册的读取权限。系统提供方可能为交付所选项目而取回其 iCloud 内容。应用复制提供方交付的内容表示，不保证原始相机文件或全部 Live Photo 组件。“共享收件箱”副本需要在应用内主动导入后才成为“本地文件”。保存或验证选定导出媒体使用相应操作所需的独立 Photos 权限；文件导出与系统分享仍由你另行发起。</li>
 <li>
 <strong>面容 ID/触控 ID/设备认证：</strong>由系统完成认证，Glimbrio 获取结果而非生物特征模板。应用锁控制访问，不等于加密所有文件，也不保证防止所有截图/录制方式。</li>
 </ul>
